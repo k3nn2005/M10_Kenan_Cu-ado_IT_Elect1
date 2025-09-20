@@ -7,6 +7,8 @@ function App () {
   <View>
       
       <CounterApp />
+      
+    
     </View>
   );
 };
