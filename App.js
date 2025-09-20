@@ -1,16 +1,17 @@
-import React from 'react';
-import { View, Text } from 'react-native';
-import CounterApp from './CounterApp';
+import { View, StyleSheet,SafeAreaView,ScrollView } from 'react-native';
+import SimpleCommentApp from './SimpleCommentApp';
 
-function App () {
-  return (
-  <View>
-      
-      <CounterApp />
-      
-    
-    </View>
-  );
-};
+import MessageApp from './MessageApp';
+export default function App(){
+  return(
+  
+    <SafeAreaView style={styles.container}>
 
-export default App;
+       <SimpleCommentApp/>
+           <MessageApp/>
+</SafeAreaView>
+    );
+}
+const styles = StyleSheet.create({
+  container:{flex: 1}
+})
